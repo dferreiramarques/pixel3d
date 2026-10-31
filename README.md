@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> Este projeto foi integrado no **Explora3D** e está descontinuado como aplicação independente.
+> O desenvolvimento continua em [dferreiramarques/monco3d](https://github.com/dferreiramarques/monco3d), na pasta `apps/voxel/`.
+> Este repositório mantém-se como referência histórica.
+
 # 🧱 Pixel3D — Modelador Voxel
 
 **Clube de Código · Centro de Inovação Carlos Fiolhais**  
