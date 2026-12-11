@@ -102,3 +102,7 @@ pixel3d/
 
 *Preparado com ❤️ para o Clube de Código · CICF · 2026*  
 *Licença MIT*
+
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://pixel3d.monco.io/privacy.html>
